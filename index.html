@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahima &amp; Prasanth Raju — Marampudi's Wedding Invitation | Dec 21, 2026</title>
+  <meta name="description" content="Marampudi Raju &amp; Smt. Sunitha request the honour of your presence and blessings on the auspicious occasion of the Holy Matrimony of their daughter Mahima (MLHP/CHO) with Prasanth Raju (Software Engineer) on Monday, 21st December 2026." />
+  <meta property="og:title" content="Mahima &amp; Prasanth Raju — Wedding Invitation" />
+  <meta property="og:description" content="Monday, 21st December 2026 • Holy Matrimony at 11:00 AM (Appanaramunilanka) &amp; Reception at 7:00 PM onwards (Sri Ramachandra Gardens, Palakol)." />
+  <meta property="og:image" content="assets/aisle-walk.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/cross-watercolor.webp" type="image/webp" />
+
+  <!-- Preload key envelope & hero assets -->
+  <link rel="preload" as="image" href="assets/envelope-opening-poster.jpg" />
+  <link rel="preload" as="image" href="assets/scatter-petal-1.png" />
+  <link rel="preload" as="image" href="assets/floral-corner.webp" />
+  <link rel="preload" as="image" href="assets/cross-watercolor.webp" />
+  <link rel="preload" as="image" href="assets/floral-divider.webp" />
+  <link rel="preload" as="image" href="assets/aisle-walk.webp" />
+
+  <!-- Google Fonts (Alex Brush + Great Vibes + Cormorant Garamond + Playfair Display + Roboto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="ce-scroll-progress" aria-hidden="true"></div>
+
+  <!-- Background Music -->
+  <audio id="ceBgAudio" loop preload="none">
+    <source src="assets/church.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="ce-template">
+    <!-- 1. 3D P & M Wax-Seal Envelope Opening Overlay -->
+    <div id="ceEnvOverlay" class="ce-env-overlay" role="dialog" aria-label="Open wedding invitation envelope">
+      <div class="ce-env-stage">
+        <img src="assets/envelope-opening-poster.jpg" alt="" class="ce-env-layer ce-env-base" />
+
+        <div id="ceEnvInnerCard" class="ce-env-inner-card" aria-hidden="true">
+          <p class="ce-env-inner-card__kicker">Marampudi's Wedding Invitation</p>
+          <h2 class="ce-env-inner-card__names ce-name-ink">Mahima <span class="ce-amp-ornate">&amp;</span> Prasanth</h2>
+          <p class="ce-env-inner-card__date">Monday, December 21, 2026</p>
+        </div>
+
+        <div id="ceEnvFlapWrap" class="ce-env-flap-wrap">
+          <img src="assets/envelope-opening-poster.jpg" alt="Wax-sealed P and M wedding invitation envelope" class="ce-env-flap-img" />
+        </div>
+
+        <div id="ceEnvSealPulse" class="ce-env-seal-pulse" aria-hidden="true"></div>
+      </div>
+      <button id="ceEnvSkip" class="ce-env-skip" type="button">Skip</button>
+    </div>
+
+    <!-- 2. Floating Petals & Bokeh Layer -->
+    <div id="cePetalsLayer" class="ce-petals-layer" aria-hidden="true"></div>
+
+    <!-- 3. Hero Section -->
+    <section class="ce-hero" aria-label="Wedding hero">
+      <div id="ceHeroPetals" class="ce-hero__petals" aria-hidden="true"></div>
+
+      <div class="ce-hero__floral-corner ce-hero__floral-corner--tl" aria-hidden="true">
+        <img src="assets/floral-corner.webp" alt="" />
+      </div>
+      <div class="ce-hero__floral-corner ce-hero__floral-corner--tr" aria-hidden="true">
+        <img src="assets/floral-corner.webp" alt="" />
+      </div>
+
+      <div class="ce-hero__content ce-hero__content-top">
+        <div class="ce-hero__cross">
+          <img src="assets/cross-watercolor.webp" alt="Christian Cross" />
+        </div>
+        <p id="guestGreetingPill" class="ce-hero__guest-pill" hidden></p>
+        <p class="ce-hero__subtitle">Marampudi's Wedding Invitation</p>
+        <h1 class="ce-hero__title">Together with our families</h1>
+        <h2 class="ce-hero__names ce-name-ink">
+          Mahima <span class="ce-amp-ornate">&amp;</span> Prasanth
+        </h2>
+      </div>
+
+      <div class="ce-hero__aisle-wrap">
+        <div class="ce-hero__aisle-bg" role="img" aria-label="Couple walking down the aisle"></div>
+      </div>
+
+      <div class="ce-hero__content ce-hero__content-bottom">
+        <div class="ce-hero__divider">
+          <img src="assets/floral-divider.webp" alt="" />
+        </div>
+
+        <div class="ce-hero__date-section">
+          <h3 class="ce-hero__date-heading">Save the Date</h3>
+          <div class="ce-scratch-wrap">
+            <div id="cePetalShelf" class="ce-hero__petal-shelf" aria-hidden="true"></div>
+            <div id="ceScratch" class="ce-scratch">
+              <div class="ce-scratch__text">Monday, December 21, 2026</div>
+              <canvas id="ceScratchCanvas" class="ce-scratch__canvas"></canvas>
+            </div>
+            <button id="ceScratchQuickBtn" type="button" class="ce-scratch__hint-btn">Or tap to reveal</button>
+          </div>
+        </div>
+
+        <div class="ce-hero__invite-msg">
+          <p>
+            <strong>Marampudi Raju &amp; Smt. Sunitha</strong> request the honour of your presence and blessings
+            on the auspicious occasion of the Holy Matrimony of our daughter
+          </p>
+          <p>With the heavenly blessings of Late Sri Marampudi Bhushanam &amp; Smt. Sundaramma</p>
+        </div>
+
+        <div class="ce-hero__countdown-section">
+          <div class="ce-hero__countdown-wrap">
+            <p class="ce-hero__countdown-label">Counting down to our special day</p>
+            <div class="ce-countdown-grid">
+              <div class="ce-countdown-col">
+                <div class="ce-countdown-unit"><span id="cdDays" class="ce-countdown-value">00</span></div>
+                <span class="ce-countdown-label">Days</span>
+              </div>
+              <div class="ce-countdown-col">
+                <div class="ce-countdown-unit"><span id="cdHours" class="ce-countdown-value">00</span></div>
+                <span class="ce-countdown-label">Hours</span>
+              </div>
+              <div class="ce-countdown-col">
+                <div class="ce-countdown-unit"><span id="cdMinutes" class="ce-countdown-value">00</span></div>
+                <span class="ce-countdown-label">Minutes</span>
+              </div>
+              <div class="ce-countdown-col">
+                <div class="ce-countdown-unit"><span id="cdSeconds" class="ce-countdown-value">00</span></div>
+                <span class="ce-countdown-label">Seconds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ce-hero__cta">
+          <button id="ceJoinBtn" class="ce-btn-gold" type="button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path>
+            </svg>
+            Join the Celebration
+          </button>
+          <span class="ce-scroll-cue" aria-hidden="true">
+            Scroll to explore
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Blessed Union Section -->
+    <section id="blessed-union" class="ce-blessed" aria-label="Blessed union">
+      <div class="ce-blessed__bg-wreath" aria-hidden="true">
+        <img src="assets/floral-corner.webp" alt="" />
+      </div>
+
+      <div class="ce-blessed__content">
+        <h2 class="ce-blessed__title">Blessed Union</h2>
+        <div class="ce-blessed__subtitle">
+          <p>“Marriage is honourable in all.” — Hebrews 13:4</p>
+          <p>“వివాహము అన్ని విషయములలో ఘనమైనది” — హెబ్రీ 13:4</p>
+        </div>
+
+        <div class="ce-blessed__divider-row">
+          <div class="ce-blessed__divider-line"></div>
+          <img src="assets/floral-divider.webp" alt="" class="ce-blessed__divider-rings" />
+          <div class="ce-blessed__divider-line ce-blessed__divider-line--right"></div>
+        </div>
+
+        <div class="ce-blessed__families">
+          <div class="ce-blessed__family">
+            <div class="ce-blessed__family-photo">
+              <img src="assets/bride-portrait.jpg" alt="Mahima cartoon portrait" />
+            </div>
+            <p class="ce-blessed__family-label">The Bride</p>
+            <h3 class="ce-blessed__family-person ce-name-ink">Mahima</h3>
+            <p class="ce-blessed__family-role">MLHP / CHO</p>
+            <p class="ce-blessed__family-parents">
+              Only Daughter of Sri Marampudi Raju (Line Inspector, APEPDL) &amp; Smt. Sunitha<br />
+              Palakol, West Godavari Dist.
+            </p>
+          </div>
+
+          <div class="ce-blessed__amp" aria-hidden="true">
+            <span>&amp;</span>
+          </div>
+
+          <div class="ce-blessed__family">
+            <div class="ce-blessed__family-photo">
+              <img src="assets/groom-portrait.jpg" alt="Prasanth Raju cartoon portrait" />
+            </div>
+            <p class="ce-blessed__family-label">The Groom</p>
+            <h3 class="ce-blessed__family-person ce-name-ink">Prasanth Raju</h3>
+            <p class="ce-blessed__family-role">Software Engineer</p>
+            <p class="ce-blessed__family-parents">
+              Elder Son of Sri Bandela Prasada Rao &amp; Smt. Prasanna Kumari<br />
+              Appanaramunilanka, Sakhinetipalli Mandal, Dr. B.R. Ambedkar Konaseema Dist.
+            </p>
+          </div>
+        </div>
+
+        <div class="ce-blessed__hosts-card">
+          <div class="ce-blessed__hosts-grid">
+            <div>
+              <p class="ce-blessed__hosts-label">Solemnized By</p>
+              <p class="ce-blessed__hosts-value">
+                Rev. Samuel Finny garu<br />
+                I.P.C. Church, Appanaramunilanka
+              </p>
+            </div>
+            <div>
+              <p class="ce-blessed__hosts-label">Pastors</p>
+              <p class="ce-blessed__hosts-value">
+                Pastor V. Prabhakar garu<br />
+                Pastor T. Jaya Raj garu
+              </p>
+            </div>
+            <div>
+              <p class="ce-blessed__hosts-label">Invited By (Yours)</p>
+              <p class="ce-blessed__hosts-value">
+                Marampudi Raju &amp; Smt. Sunitha<br />
+                Brother: Mr. Dileep Kumar
+              </p>
+            </div>
+            <div>
+              <p class="ce-blessed__hosts-label">Residence &amp; Contact</p>
+              <p class="ce-blessed__hosts-value">
+                3-3-33/1, Sri Krishna Nagar, Near G.D.M. Church, Palakol, W.G. Dist.<br />
+                <a href="tel:+918125558700">8125558700</a> &middot; <a href="tel:+917288084880">7288084880</a>
+              </p>
+            </div>
+          </div>
+          <p class="ce-blessed__hosts-footer">
+            With best compliments from Near &amp; Dear &mdash; Marampudi Brothers, relatives &amp; well-wishers
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Celebration Timeline -->
+    <section id="details" class="ce-details" aria-label="Wedding details">
+      <div class="ce-details__dots" aria-hidden="true"></div>
+      <div class="ce-container">
+        <div class="ce-details__header">
+          <h2 class="ce-details__title">Celebration Timeline</h2>
+          <div class="ce-details__divider-row">
+            <div class="ce-details__divider-line"></div>
+            <img src="assets/floral-divider.webp" alt="" class="ce-details__rings" />
+            <div class="ce-details__divider-line"></div>
+          </div>
+          <p class="ce-details__verse">
+            “Two are better than one.”
+            <span class="ce-details__verse-ref">— Ecclesiastes 4:9</span>
+          </p>
+        </div>
+
+        <div class="ce-details__grid">
+          <div class="ce-event-card">
+            <div class="ce-event-card__image-wrap">
+              <img src="assets/event-wedding.jpg" alt="Holy Matrimony" class="ce-event-card__image" />
+              <div class="ce-event-card__image-overlay"></div>
+              <div class="ce-event-card__shimmer" aria-hidden="true"></div>
+              <div class="ce-event-card__image-info">
+                <div class="ce-event-card__icon-badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M10 9h4"></path>
+                    <path d="M12 7v5"></path>
+                    <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+                    <path d="m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9"></path>
+                    <path d="M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14"></path>
+                  </svg>
+                </div>
+                <span class="ce-event-card__name">Holy Matrimony</span>
+              </div>
+            </div>
+            <div class="ce-event-card__body">
+              <div class="ce-event-card__meta">
+                <div class="ce-event-card__meta-row">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--ce-gold)" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 6v6l4 2"></path>
+                  </svg>
+                  <span>11:00 AM</span>
+                </div>
+                <div class="ce-event-card__meta-row">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--ce-gold)" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Bridegroom's Home, Appanaramunilanka, Sakhinetipalli Mandal, Dr. B.R. Ambedkar Konaseema Dist.</span>
+                </div>
+              </div>
+              <p class="ce-event-card__desc">Monday, December 21, 2026</p>
+              <a href="https://maps.google.com/?q=Appanaramunilanka+Sakhinetipalli+Mandal+Andhra+Pradesh" target="_blank" rel="noopener noreferrer" class="ce-event-card__map-link">View Map →</a>
+              <div class="ce-event-card__dress-code">
+                <span class="ce-event-card__dress-code-label">Solemnized By</span>
+                <span class="ce-event-card__dress-code-sep">:</span>
+                <span class="ce-event-card__dress-code-value">Rev. Samuel Finny garu (I.P.C. Church)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ce-event-card">
+            <div class="ce-event-card__image-wrap">
+              <img src="assets/event-reception.jpg" alt="Wedding Reception" class="ce-event-card__image" />
+              <div class="ce-event-card__image-overlay"></div>
+              <div class="ce-event-card__shimmer" aria-hidden="true"></div>
+              <div class="ce-event-card__image-info">
+                <div class="ce-event-card__icon-badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"></path>
+                    <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"></path>
+                    <path d="m2.1 21.8 6.4-6.3"></path>
+                    <path d="m19 5-7 7"></path>
+                  </svg>
+                </div>
+                <span class="ce-event-card__name">Wedding Reception</span>
+              </div>
+            </div>
+            <div class="ce-event-card__body">
+              <div class="ce-event-card__meta">
+                <div class="ce-event-card__meta-row">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--ce-gold)" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 6v6l4 2"></path>
+                  </svg>
+                  <span>7:00 PM Onwards</span>
+                </div>
+                <div class="ce-event-card__meta-row">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--ce-gold)" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Sri Ramachandra Gardens, Bradipet Bypass Road, Palakol</span>
+                </div>
+              </div>
+              <p class="ce-event-card__desc">Monday, December 21, 2026</p>
+              <a href="https://maps.google.com/?q=Sri+Ramachandra+Gardens+Bradipet+Bypass+Road+Palakol" target="_blank" rel="noopener noreferrer" class="ce-event-card__map-link">View Map →</a>
+              <div class="ce-event-card__dress-code">
+                <span class="ce-event-card__dress-code-label">Hospitality</span>
+                <span class="ce-event-card__dress-code-sep">:</span>
+                <span class="ce-event-card__dress-code-value">Dinner &amp; Blessings at 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Dual Venue Guide & Google Maps (Both Locations Shown) -->
+    <section id="venue-map" class="ce-venue" aria-label="Venue Locations and Google Maps">
+      <div class="ce-container">
+        <div class="ce-venue__header">
+          <span class="ce-venue__eyebrow">Directions &amp; Locations</span>
+          <h2 class="ce-venue__title">Venue Locations</h2>
+          <p class="ce-venue__subtitle">Both ceremony and reception venues with direct Google Maps navigation</p>
+        </div>
+
+        <div class="ce-venue__grid">
+          <!-- Map 1: Holy Matrimony -->
+          <div class="ce-venue__card">
+            <div class="ce-corner-tl"></div>
+            <div class="ce-corner-br"></div>
+            <span class="ce-venue__badge">1. Holy Matrimony</span>
+            <div class="ce-venue__info">
+              <h3 class="ce-venue__name">Bridegroom's Home, Appanaramunilanka</h3>
+              <p class="ce-venue__address">
+                Appanaramunilanka, Sakhinetipalli Mandal, Dr. B.R. Ambedkar Konaseema Dist., Andhra Pradesh
+              </p>
+              <p class="ce-venue__time">Mon, Dec 21, 2026 • 11:00 AM</p>
+            </div>
+            <div class="ce-venue__map-frame">
+              <iframe
+                title="Holy Matrimony venue map — Appanaramunilanka"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Appanaramunilanka%2C%20Sakhinetipalli%20Mandal%2C%20Andhra%20Pradesh&t=&z=14&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+            <div class="ce-venue__actions">
+              <a href="https://maps.google.com/?q=Appanaramunilanka+Sakhinetipalli+Mandal+Andhra+Pradesh" target="_blank" rel="noopener noreferrer" class="ce-btn-gold">
+                Open Matrimony Map
+              </a>
+            </div>
+          </div>
+
+          <!-- Map 2: Wedding Reception -->
+          <div class="ce-venue__card">
+            <div class="ce-corner-tl"></div>
+            <div class="ce-corner-br"></div>
+            <span class="ce-venue__badge">2. Wedding Reception</span>
+            <div class="ce-venue__info">
+              <h3 class="ce-venue__name">Sri Ramachandra Gardens, Palakol</h3>
+              <p class="ce-venue__address">
+                Bradipet Bypass Road, Palakol, West Godavari Dist., Andhra Pradesh
+              </p>
+              <p class="ce-venue__time">Mon, Dec 21, 2026 • 7:00 PM Onwards</p>
+            </div>
+            <div class="ce-venue__map-frame">
+              <iframe
+                title="Wedding Reception venue map — Sri Ramachandra Gardens, Palakol"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Sri%20Ramachandra%20Gardens%2C%20Bradipet%20Bypass%20Road%2C%20Palakol&t=&z=15&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+            <div class="ce-venue__actions">
+              <a href="https://maps.google.com/?q=Sri+Ramachandra+Gardens+Bradipet+Bypass+Road+Palakol" target="_blank" rel="noopener noreferrer" class="ce-btn-gold">
+                Open Reception Map
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Wedding Video Showcase Section -->
+    <section id="wedding-video" class="ce-video" aria-label="Wedding invitation video">
+      <div class="ce-container">
+        <div class="ce-video__header">
+          <h2 class="ce-video__title">Our Wedding Invitation Film</h2>
+          <p class="ce-video__subtitle">A cherished keepsake celebrating the union of Mahima &amp; Prasanth Raju</p>
+        </div>
+
+        <div class="ce-video__frame-wrap">
+          <div class="ce-corner-tl"></div>
+          <div class="ce-corner-br"></div>
+          <div class="ce-video__box">
+            <video
+              id="ceWeddingVideo"
+              class="ce-video__player"
+              playsinline
+              preload="metadata"
+              poster="assets/rsvp-church-watercolor.webp">
+              <source src="assets/wedding-video.mp4" type="video/mp4" />
+            </video>
+            <button id="ceVideoPosterBtn" type="button" class="ce-video__poster-overlay" aria-label="Play wedding invitation video">
+              <span class="ce-video__play-circle" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 3px">
+                  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
+                </svg>
+              </span>
+              <span class="ce-video__poster-caption">Watch Wedding Invitation Video</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="ce-footer" aria-label="Footer">
+      <div class="ce-footer__watermark" aria-hidden="true">
+        <span class="ce-footer__watermark-text">Mahima &amp; Prasanth</span>
+      </div>
+      <div class="ce-footer__content">
+        <h2 class="ce-footer__names ce-name-ink">Mahima <span class="ce-amp-ornate">&amp;</span> Prasanth</h2>
+        <p class="ce-footer__verse">
+          “Therefore what God has joined together, let no one separate.”
+          <span class="ce-footer__verse-ref">Mark 10:9</span>
+        </p>
+        <p class="ce-footer__date">Monday, December 21, 2026</p>
+
+        <div class="ce-footer__rings-divider">
+          <div class="ce-footer__rings-line"></div>
+          <img src="assets/floral-divider.webp" alt="" class="ce-footer__rings-img" />
+          <div class="ce-footer__rings-line"></div>
+        </div>
+
+        <p class="ce-footer__credit">
+          Yours lovingly,<br />
+          <strong>Marampudi Raju &amp; Smt. Sunitha</strong> &middot; Brother: <strong>Mr. Dileep Kumar</strong><br />
+          Palakol, West Godavari Dist. &middot; With best compliments from Near &amp; Dear
+        </p>
+
+        <div class="ce-footer__share-row">
+          <a id="ceShareWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="ce-footer__share-btn">Share on WhatsApp</a>
+          <button id="ceCalendarBtn" type="button" class="ce-footer__share-btn">Add to Calendar (.ics)</button>
+          <button id="ceCopyLinkBtn" type="button" class="ce-footer__share-btn">Copy Invite Link</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Music Toggle -->
+    <button id="ceMusicBtn" type="button" class="ce-music" aria-label="Play music">
+      <span class="ce-music__icon" aria-hidden="true">♪</span>
+      <span id="ceMusicLabel">Sound On</span>
+    </button>
+  </div>
+
+  <!-- Animation & Utility Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
